@@ -1,4 +1,4 @@
-# Apache HttpComponents (apache-http)
+# Apache HttpComponents
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,84 +66,166 @@
 
 Apache HttpComponents is a set of Java HTTP components, including a feature-rich HTTP client (HttpClient 5.x) and HTTP server components. It provides connection pooling, async I/O, TLS/SSL support, authentication, cookie management, and content negotiation for Java applications making HTTP requests.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/apache-http/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/apache-http/refs/heads/main/apis.yml)
+**Areas:** Apache · HTTP Client · Java · Open Source · SDK
 
-## Scope
+## Apache HttpComponents on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Apache HttpComponents is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apache-http/](https://apis.io/providers/apache-http/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (3)
 
-- Apache
-- HTTP Client
-- Java
-- Open Source
-- SDK
+- [Apache HttpComponents Java SDK](https://apis.io/apis/apache-http/apache-http-java-sdk/) — Maven artifact for Apache HttpComponents HttpClient 5.x providing full HTTP client functionality including fluent API, async client, and reactive streams…
+- [Apache HttpComponents Configuration API](https://apis.io/apis/apache-http/apache-http-configuration-api/) — Client configuration operations
+- [Apache HttpComponents Requests API](https://apis.io/apis/apache-http/apache-http-requests-api/) — HTTP request execution operations
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-16
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Apache HttpComponents Client API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Java HTTP client library API for executing HTTP requests with connection pooling, async I/O, TLS/SSL, authentication, cookie management, and proxy support via Apache HttpComponents 5.x.
+- [Apache Http Agentic Access](https://apis.io/agentic-access/apache-http/apache-http-agentic-access/)
 
-- **Human URL:** [https://hc.apache.org/httpcomponents-client-5.3.x/](https://hc.apache.org/httpcomponents-client-5.3.x/)
+#### JSON Schema (4)
 
-#### Tags
+The data models the API reads and writes.
 
-- Authentication
-- Connection Pooling
-- HTTP Client
-- Java
-- TLS
+- [ConnectionConfig](https://apis.io/schemas/apache-http/http-client-connectionconfig/)
+- [HttpRequest](https://apis.io/schemas/apache-http/http-client-httprequest/)
+- [HttpResponse](https://apis.io/schemas/apache-http/http-client-httpresponse/)
+- [ProxyConfig](https://apis.io/schemas/apache-http/http-client-proxyconfig/)
 
-#### Properties
+#### JSON Structure (4)
 
-- [Documentation](https://hc.apache.org/httpcomponents-client-5.3.x/)
-- [OpenAPI](openapi/apache-http-client-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/apache-http-client.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/apache-http-client.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/http-client-httprequest-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/apache-http-client-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+Data models expressed in JSON Structure.
 
-### Apache HttpComponents Java SDK
+- [Http Client Connectionconfig Structure](https://apis.io/json-structure/apache-http/http-client-connectionconfig-structure/)
+- [Http Client Httprequest Structure](https://apis.io/json-structure/apache-http/http-client-httprequest-structure/)
+- [Http Client Httpresponse Structure](https://apis.io/json-structure/apache-http/http-client-httpresponse-structure/)
+- [Http Client Proxyconfig Structure](https://apis.io/json-structure/apache-http/http-client-proxyconfig-structure/)
 
-Maven artifact for Apache HttpComponents HttpClient 5.x providing full HTTP client functionality including fluent API, async client, and reactive streams support.
+#### JSON-LD (1)
 
-- **Human URL:** [https://hc.apache.org/httpcomponents-client-5.3.x/dependency-info.html](https://hc.apache.org/httpcomponents-client-5.3.x/dependency-info.html)
+Linked-data contexts for the provider's vocabulary.
 
-#### Tags
+- [Apache Http Client Context](https://apis.io/jsonld/apache-http/apache-http-client-context/)
 
-- Java
-- Maven
-- SDK
+#### Vocabulary (1)
 
-#### Properties
+The provider's domain terms, defined.
 
-- [Documentation](https://hc.apache.org/httpcomponents-client-5.3.x/dependency-info.html)
-- [SDK](https://search.maven.org/artifact/org.apache.httpcomponents.client5/httpclient5)
-- [Postman Collection](collections/apache-http-client.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/apache-http-client.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Apache HttpComponents Vocabulary](https://apis.io/vocabularies/apache-http/apache-http-vocabulary/)
 
-## Common Properties
+#### Examples (4)
 
+Example requests and responses.
+
+- [Http Client Connectionconfig Example](https://apis.io/examples/apache-http/http-client-connectionconfig-example/)
+- [Http Client Httprequest Example](https://apis.io/examples/apache-http/http-client-httprequest-example/)
+- [Http Client Httpresponse Example](https://apis.io/examples/apache-http/http-client-httpresponse-example/)
+- [Http Client Proxyconfig Example](https://apis.io/examples/apache-http/http-client-proxyconfig-example/)
+
+#### Collections (3)
+
+Postman and Open Collection request collections.
+
+- [Apache HttpComponents Client API](https://apis.io/collections/apache-http/open-apache-http-client/)
+- [Apache HttpComponents Client Configuration API](https://apis.io/collections/apache-http/open-apache-http-configuration-api/)
+- [Apache HttpComponents Client Configuration Requests API](https://apis.io/collections/apache-http/open-apache-http-requests-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Apache HttpComponents — jsonschema rules](https://apis.io/rules/apache-http/apache-http-jsonschema-spectral-rules/)
+- [Apache HttpComponents API Rules](https://apis.io/rules/apache-http/apache-http-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Apache Http Domain Security](https://apis.io/security/apache-http/apache-http-domain-security/)
+- [Apache Http Vulnerability Disclosure](https://apis.io/security/apache-http/apache-http-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Apache Http Plans Pricing](https://apis.io/plans/apache-http/apache-http-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Apache Http Rate Limits](https://apis.io/rate-limits/apache-http/apache-http-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Apache Http Finops](https://apis.io/finops/apache-http/apache-http-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.apache.org/)
 - [Documentation](https://hc.apache.org/)
-- [Getting Started](https://hc.apache.org/httpcomponents-client-5.3.x/quickstart.html)
-- [GitHub Organization](https://github.com/apache)
-- [GitHub Repository](https://github.com/apache/httpcomponents-client)
-- [Spectral Rules](rules/apache-http-spectral-rules.yml)
-- [Vocabulary](vocabulary/apache-http-vocabulary.yaml)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
+- [Getting started](https://hc.apache.org/httpcomponents-client-5.3.x/quickstart.html)
+- [Blog](https://hc.apache.org/news.html)
+- [GitHub](https://github.com/apache)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** info@apievangelist.com
+**Kin Score 33.2** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 49.5 |
+| Contract governance | 27.3 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 7.9 |
+
+**Agent readiness 15.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/apache-http/](https://apis.io/providers/apache-http/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Apache HttpComponents: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/apache-http/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
